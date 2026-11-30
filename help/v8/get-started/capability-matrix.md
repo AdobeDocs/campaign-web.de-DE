@@ -52,9 +52,9 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 9f6e7f05783276d217311e1b2ab6ea6bb1f8b536
+source-git-commit: edf7c06a791d6b41622ff1dd93aa02cac7b94b33
 workflow-type: tm+mt
-source-wordcount: '2498'
+source-wordcount: '2491'
 ht-degree: 94%
 ---
 # Campaign Web und Campaign-Client-Konsole {#capabilities-matrix}
@@ -192,7 +192,7 @@ Diese neue, moderne Campaign-Benutzeroberfläche vereinfacht die Gestaltung und 
 Die folgenden Integrationen sind über die Adobe Campaign-Client-Konsole verfügbar, jedoch noch nicht über die Campaign Web-Benutzeroberfläche. Verwenden Sie die bereitgestellten Links, um die Dokumentation zu Campaign v8 (Client-Konsole) zu durchsuchen und mehr über diese Integrationen zu erfahren:
 
 * Nutzung von Adobe Analytics-Daten und KPI-Freigabe. [Weitere Informationen](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aa.html?lang=de){target="_blank"}
-* Freigabe von Audiences mit [!DNL Adobe CX Enterprise] (Adobe Audience Manager). [Weitere Informationen](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/audience-sharing/sharing-audiences-with-adobe-experience-cloud.html?lang=de){target="_blank"}
+* Freigabe von Audiences mit [!DNL Adobe CX Enterprise] (Adobe Audience Manager). [Weitere Informationen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}
 * Integration mit Adobe Target. [Weitere Informationen](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-at.html?lang=de){target="_blank"}
 * Integration mit Adobe Experience Cloud Triggers. [Weitere Informationen](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-triggers.html?lang=de){target="_blank"}
 
