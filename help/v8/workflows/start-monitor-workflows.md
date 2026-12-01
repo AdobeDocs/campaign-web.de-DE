@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '567'
-ht-degree: 100%
+source-wordcount: '583'
+ht-degree: 97%
 ---
 # Starten und Überwachen Ihres Workflows {#start-monitor}
 
@@ -23,6 +23,8 @@ Sobald Sie Ihren Workflow erstellt und die Aufgaben in der Arbeitsfläche entwor
 ## Workflow starten {#start}
 
 Um den Workflow zu starten, navigieren Sie zum Menü **[!UICONTROL Workflows]** oder zur zugehörigen Kampagne und klicken Sie auf die Schaltfläche **[!UICONTROL Starten]** in der rechten oberen Ecke der Arbeitsfläche.
+
+Der Workflow kann nicht gestartet werden, wenn für eine aktivierte Aktivität Daten aus einer deaktivierten Aktivität benötigt werden. [Weitere Informationen](orchestrate-activities.md#manage)
 
 Nach Ausführung des Workflows wird jede Aktivität auf der Arbeitsfläche sequenziell ausgeführt, bis das Ende des Workflows erreicht ist.
 
