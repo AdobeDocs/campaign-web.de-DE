@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '1791'
-ht-degree: 96%
+source-wordcount: '1827'
+ht-degree: 94%
 ---
 # Orchestrieren von Aktivitäten {#orchestrate}
 
@@ -55,7 +55,7 @@ Die Symbolleiste, die sich in der oberen rechten Ecke der Arbeitsfläche befinde
 
 ## Speichern oder verwerfen der Änderungen {#save-cancel}
 
-Klicken Sie auf **[!UICONTROL Speichern]** oben auf dem Bildschirm, um die an Ihrem Workflow vorgenommenen Änderungen zu speichern.
+Klicken Sie auf die Schaltfläche **[!UICONTROL Speichern]** oben im Bildschirm, um die an Ihrem Workflow vorgenommenen Änderungen zu speichern.
 
 Sobald Sie eine Änderung vornehmen, wird neben **[!UICONTROL Speichern]** auch eine Schaltfläche **[!UICONTROL Abbrechen]** verfügbar. Klicken Sie darauf, um alle nicht gespeicherten Änderungen zu verwerfen und den Workflow auf die zuletzt gespeicherte Version zurückzusetzen. Da diese Aktion nicht rückgängig gemacht werden kann, wird eine Bestätigungsmeldung angezeigt, bevor die Änderungen verworfen werden.
 
@@ -74,6 +74,10 @@ Sie haben folgende Möglichkeiten:
 * **Verschieben** Sie eine Aktivität und alle untergeordneten Knoten in eine andere Transition. Siehe [diesen Abschnitt](#move).
 * Rufen Sie die **Ausführungsoptionen** der Aktivität auf.
 * Zugreifen auf die **Protokolle und Aufgaben** der Aktivität.
+
+>[!NOTE]
+>
+>Eine deaktivierte Aktivität erzeugt keine Daten. Daher können Sie den Workflow nicht starten, wenn eine aktivierte Aktivität diese Daten benötigt, auch nicht mit anderen Aktivitäten dazwischen. Um den Workflow bei einer Aktivität zu stoppen, pausieren Sie stattdessen die Aktivität .
 
 Bei mehreren **Zielgruppenbestimmungsaktivitäten**, z. B. **Kombinieren** oder **Deduplizierung**, können Sie die verbleibende Population verarbeiten und in eine zusätzliche ausgehende Transition einschließen. Wenn Sie beispielsweise die Aktivität **Aufspaltung** verwenden, besteht das Komplement aus der Population, die keiner der zuvor definierten Teilmengen entsprochen hat. Um diese Funktion zu verwenden, aktivieren Sie die Option **Komplement erzeugen**.
 

@@ -12,14 +12,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '138'
-ht-degree: 100%
+source-wordcount: '167'
+ht-degree: 83%
 ---
 # Aktualisierungen der Dokumentation {#latest-updates}
 
 Auf dieser Seite finden Sie alle Aktualisierungen der Dokumentation für Adobe Campaign Web.
+
+## November 2026 {#november-2026}
+
+* Es wurde ein Hinweis zu deaktivierten Aktivitäten hinzugefügt: Sie können einen Workflow nicht starten, wenn eine aktivierte Aktivität Daten von einer deaktivierten Aktivität benötigt. Pausieren Sie stattdessen die Aktivität . [Weitere Informationen](../workflows/orchestrate-activities.md#manage)
 
 ## Juni 2026 {#june-2026}
 
