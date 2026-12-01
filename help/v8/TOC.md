@@ -6,7 +6,7 @@ title: Dokumentation zu Adobe Campaign Web
 description: Dokumentation zu Campaign Web
 breadcrumb-title: Campaign Web-Benutzeroberfläche
 nudge: true
-source-git-commit: fac753687b4d21f2b691ec3b1d30a839b2818eb9
+source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
 workflow-type: tm+mt
 source-wordcount: '1085'
 ht-degree: 98%
@@ -24,7 +24,7 @@ ht-degree: 98%
     + [Versionen 2025](rn/release-notes-25.md)
     + [Versionen 2024](rn/release-notes-24.md)
   + {hide-from-toc}[Aktualisierungen der Dokumentation](rn/documentation-updates.md)
-+ Jetzt loslegen {#start}
++ Erste Schritte {#start}
   + [Erste Schritte](get-started/get-started.md)
   + [Herstellen einer Verbindung zu Campaign](get-started/connect-to-campaign.md)
   + {hide-from-toc}[Entdecken der Benutzeroberfläche](get-started/user-interface.md)
@@ -34,7 +34,7 @@ ht-degree: 98%
   + [Auswählen von Attributen und Hinzufügen dieser Auswahl zu den Favoriten](get-started/attributes.md)
   + [Berechtigungen](get-started/permissions.md)
   + [Campaign Web und Client-Konsole](get-started/capability-matrix.md)
-  + {hide-from-toc}[Arbeiten mit KI](get-started/ai-features.md)
+  + [Arbeiten mit KI](get-started/ai-features.md)
   + [Wechsel von Campaign Standard zu v8](rn/acs-migration.md)
   + {hide-from-toc}[KI-gestützte Kontexthilfe](get-started/using-ai.md)
   + [Häufig gestellte Fragen](get-started/faq.md)
@@ -310,7 +310,7 @@ ht-degree: 98%
     + [Erstellen und Veröffentlichen von Schemata](administration/schemas-create-publish.md)
     + [Arbeiten mit benutzerdefinierten Formularen](administration/schemas-custom-forms.md)
   + {hide-from-toc}[Konfigurieren benutzerdefinierter Felder](administration/custom-fields.md)
-  + [Konfigurieren von Optionen in [!DNL Campaign] &#x200B;](administration/options.md)
+  + [Konfigurieren von Optionen in [!DNL Campaign] ](administration/options.md)
   + [Zeitzonenverwaltung](administration/timezone-management.md)
   + Externe Konten {#external-accounts}
     + [Erstellen externer Konten](administration/create-external-account.md)
