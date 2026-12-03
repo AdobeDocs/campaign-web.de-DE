@@ -27,7 +27,7 @@ ht-degree: 88%
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
 >title="Aktivität „Anreicherung“"
->abstract="Die Aktivität **Anreicherung** ermöglicht es Ihnen, die Zielgruppendaten um zusätzliche Informationen aus der Datenbank zu erweitern. Sie wird in einem Workflow häufig nach den Segmentierungsaktivitäten verwendet."
+>abstract="Die Aktivität **Anreicherung** ermöglicht es, die Zielgruppendaten um zusätzliche Informationen aus der Datenbank zu erweitern. Sie wird in einem Workflow häufig nach den Segmentierungsaktivitäten verwendet."
 
 Die Aktivität der **Anreicherung** ist eine **Zielgruppenbestimmungs-Aktivität**. Sie erweitert die Zielgruppendaten um zusätzliche Informationen aus der Datenbank. Sie wird in einem Workflow häufig nach den Segmentierungsaktivitäten verwendet.
 
@@ -43,7 +43,7 @@ Anreicherungsdaten können verschiedene Ursprünge haben:
 * **Andere Arbeitstabelle**:
   * Targeting einer Kundengruppe und Hinzufügen der Felder „Betrag“ und „Produkttyp“ aus der „Kauf“-Tabelle.
 
-* **Eine externe Datenbank**: Felder aus einer in einer externen Datenbank gespeicherten Tabelle hinzufügen. [Weitere Informationen](#external-data).
+* **Eine externe Datenbank**: Fügen Sie Felder aus einer Tabelle hinzu, die in einer externen Datenbank gespeichert ist. [Weitere Informationen](#external-data).
 
 Nachdem die Anreicherungsdaten dem Workflow hinzugefügt wurden, können sie in nachfolgenden Aktivitäten verwendet werden, um Kundinnen und Kunden basierend auf ihren Verhaltensweisen, Vorlieben und Bedürfnissen in unterschiedliche Gruppen zu segmentieren. Sie können auch zur Erstellung personalisierter Marketing-Nachrichten und -Kampagnen verwendet werden, die bei Ihrer Zielgruppe Anklang finden.
 
@@ -67,7 +67,7 @@ Führen Sie die folgenden Schritte aus, um die Aktivität **Anreicherung** zu ko
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment_data"
 >title="Aktivität „Anreicherung“"
->abstract="Nachdem Anreicherungsdaten zum Workflow hinzugefügt wurden, können sie in den nachfolgenden Aktivitäten verwendet werden, um Kundinnen und Kunden basierend auf ihren Verhaltensweisen, Voreinstellungen und Anforderungen in verschiedene Gruppen zu segmentieren oder um personalisierte Marketing-Nachrichten und -Kampagnen zu erstellen, die bei Ihrer Zielgruppe Anklang finden."
+>abstract="Nachdem Anreicherungsdaten zum Workflow hinzugefügt wurden, können sie in den nachfolgenden Aktivitäten verwendet werden, um Kundinnen und Kunden basierend auf ihren Verhaltensweisen, Voreinstellungen und Anforderungen in verschiedene Gruppen zu segmentieren oder um personalisierte Marketing-Nachrichten und -Kampagnen zu erstellen, die bei der Zielgruppe Anklang finden."
 
 Der Abschnitt **Anreicherungsdaten** ist in den Aktivitäten **Anreicherung** und **Zielgruppe erstellen** (Abfragetyp) verfügbar. Damit können Sie die Zieldaten mit zusätzlichen Informationen aus der Datenbank anreichern, z. B. mit Vertragsreferenzen oder Newsletter-Abonnements. Diese Daten werden mit der Zielgruppe in der Workflow-**Arbeitstabelle** gespeichert und stehen für nachfolgende Aktivitäten zur Verfügung. Sie können einzelne Anreicherungsattribute, Sammlungs-Links oder Ausdrücke hinzufügen und auf erweiterte Optionen zugreifen.
 
@@ -119,9 +119,9 @@ Für jede Aktivität stehen folgende Optionen zur Verfügung:
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment_simplejoin"
 >title="Definition der Relation"
->abstract="Erstellen Sie eine Verknüpfung zwischen den Daten der Arbeitstabelle und der Adobe Campaign-Datenbank. Wenn Sie beispielsweise Daten aus einer Datei laden, die die Kundennummer, das Land und die E-Mail-Adresse der Empfängerinnen und Empfänger enthält, müssen Sie eine Verknüpfung zur Ländertabelle erstellen, um diese Information in den Empfangsprofilen zu aktualisieren."
+>abstract="Eine Verknüpfung zwischen den Daten der Arbeitstabelle und der Adobe Campaign-Datenbank erstellen. Wenn beispielsweise Daten aus einer Datei geladen werden, die die Kundennummer, das Land und die E-Mail-Adresse der Empfängerinnen und Empfänger enthält, muss eine Verknüpfung zur Ländertabelle erstellt werden, um diese Information in den Empfangsprofilen zu aktualisieren."
 
-Der Abschnitt **[!UICONTROL Relationsdefinition]** dient der Erzeugung einer Relation zwischen den Daten der Arbeitstabelle und der Adobe Campaign-Datenbank. Wenn Sie beispielsweise Daten aus einer Datei laden, die die Kundennummer, das Land und die E-Mail-Adresse der Empfängerinnen und Empfänger enthält, müssen Sie eine Verknüpfung zur Ländertabelle erstellen, um diese Information in den Empfangsprofilen zu aktualisieren.
+Der Abschnitt **[!UICONTROL Relationsdefinition]** dient der Erzeugung einer Relation zwischen den Daten der Arbeitstabelle und der Adobe Campaign-Datenbank. Wenn beispielsweise Daten aus einer Datei geladen werden, die die Kundennummer, das Land und die E-Mail-Adresse der Empfängerinnen und Empfänger enthält, muss eine Verknüpfung zur Ländertabelle erstellt werden, um diese Information in den Empfangsprofilen zu aktualisieren.
 
 Es stehen verschiedene Relationstypen zur Verfügung:
 
@@ -151,7 +151,7 @@ Ein Workflow-Beispiel mit Relationen ist im Abschnitt [Beispiele](#link-example)
 
 ## Mit externen Datenbankdaten anreichern {#external-data}
 
-Mit den Aktivitäten **Anreicherung** und **Zielgruppe aufbauen** (Abfragetyp) können Sie Felder aus einer Tabelle hinzufügen, die in einer externen Datenbank gespeichert ist, indem Sie ein externes **[!UICONTROL Federated Data Access (FDA)-]** verwenden. [Erfahren Sie, wie Sie ein externes Konto konfigurieren](../../administration/create-external-account.md).
+Mit den Aktivitäten **Anreicherung** und **Zielgruppe aufbauen** (Abfragetyp) können Sie Felder aus einer Tabelle hinzufügen, die in einer externen Datenbank gespeichert ist, indem Sie ein externes **[!UICONTROL Federated Data Access (FDA)]**-Konto verwenden. [Erfahren Sie, wie Sie ein externes Konto konfigurieren](../../administration/create-external-account.md).
 
 >[!NOTE]
 >
@@ -159,25 +159,25 @@ Mit den Aktivitäten **Anreicherung** und **Zielgruppe aufbauen** (Abfragetyp) k
 
 Gehen Sie wie folgt vor, um Felder für externe Datenbanken hinzuzufügen:
 
-1. Klicken Sie im Abschnitt **[!UICONTROL Anreicherungsdaten]** des Aktivitätsbereichs auf **[!UICONTROL Feld Externe Datenbank hinzufügen]**.
-1. Wählen Sie das zu verwendende externe FDA-Konto aus und durchsuchen Sie die Tabelle, oder geben Sie den Namen der Tabelle ein, die Sie verwenden möchten.
-1. Wählen Sie die gewünschten Spalten aus und klicken Sie auf **Hinzufügen**.
+1. Klicken Sie im Abschnitt **[!UICONTROL Anreicherungsdaten]** des Aktivitätsbereichs auf **[!UICONTROL Feld für externe Datenbank hinzufügen]**.
+1. Select : Das zu verwendende externe FDA-Konto und anschließend den Namen der Tabelle, die Sie verwenden möchten, durchsuchen oder eingeben.
+1. Wählen Sie die benötigten Spalten in Select aus und klicken Sie auf **Hinzufügen**.
 
    ![Screenshot mit der Schaltfläche für die externe Datenbank](../assets/workflow-enrichment8.png)
 
-1. Definieren Sie **[!UICONTROL Abschnitt „Abstimmkriterien]** das Attribut **[!UICONTROL Source]** und die externe Spalte **[!UICONTROL Destination]**, um Daten abzustimmen. Sie können mehrere Joins hinzufügen, indem Sie auf **[!UICONTROL Verknüpfung hinzufügen]** klicken.
+1. Definieren Sie im Abschnitt **[!UICONTROL Abstimmkriterien]** das Attribut **[!UICONTROL Source]** und die externe Spalte **[!UICONTROL Ziel]**, um Daten abzustimmen. Sie können mehrere Joins hinzufügen, indem Sie auf **[!UICONTROL Join hinzufügen]** klicken.
 
-1. Wählen Sie in **[!UICONTROL Dropdown-Liste]** Erfasste Daten“ aus, wie übereinstimmende Zeilen erfasst werden:
+1. Wählen Sie in der Dropdown-Liste **[!UICONTROL Erfasste Daten]** aus, wie übereinstimmende Zeilen erfasst werden:
 
    * **[!UICONTROL Alle Zeilen erfassen]**: ruft jede übereinstimmende Zeile ab.
-   * **[!UICONTROL Anzahl der Zeilen begrenzen]**: ruft bis zu einer von Ihnen definierten Anzahl von Zeilen ab. Aktivieren Sie **[!UICONTROL Sortierung aktivieren]**, um die Reihenfolge zu definieren, in der entschieden wird, welche Zeilen beibehalten werden.
-   * **[!UICONTROL Einzelne Zeile (Experte)]**: optimiert die Abfrage, indem angenommen wird, dass eine einzelne Zeile übereinstimmt. Wenn diese Annahme nicht korrekt ist, kann das Ergebnis fehlerhaft sein (fehlende oder duplizierte Daten).
+   * **[!UICONTROL Zeilenanzahl begrenzen]**: ruft bis zu einer von Ihnen definierten Anzahl von Zeilen ab. Aktivieren Sie **[!UICONTROL Sortierung aktivieren]**, um die Reihenfolge zu definieren, in der die Zeilen beibehalten werden.
+   * **[!UICONTROL Einzelne Zeile (Experte)]**: Optimiert die Abfrage, indem angenommen wird, dass eine einzelne Zeile übereinstimmt. Wenn diese Annahme nicht korrekt ist, kann das Ergebnis fehlerhaft sein (fehlende oder duplizierte Daten).
    * **[!UICONTROL Zeilen aggregieren]**: Verwenden Sie diese Option, wenn die erfassten Spalten bereits aggregierte Werte enthalten, z. B. eine Anzahl oder einen Durchschnitt.
    * **[!UICONTROL Zusammenführen]**: Führt die übereinstimmenden Zeilen in einem Ergebnis zusammen.
 
    >[!NOTE]
    >
-   >Für die Optionen **[!UICONTROL Begrenzung der Zeilenanzahl]** und **[!UICONTROL Zusammenführen]** können Sie **[!UICONTROL Sortierung aktivieren]** um die Reihenfolge zu definieren, mit der entschieden wird, welche Zeilen beibehalten werden, oder die Zusammenführungsreihenfolge.
+   >Für die Optionen **[!UICONTROL Begrenzung der Zeilenanzahl]** und **[!UICONTROL Zusammenführen]** können Sie **[!UICONTROL Sortierung aktivieren]**, um die Reihenfolge zu definieren, mit der entschieden wird, welche Zeilen beibehalten werden, oder die Zusammenführungsreihenfolge definieren.
 
 1. Klicken Sie optional auf **[!UICONTROL Filter erstellen]**, um die externen Daten mithilfe des Abfrage-Modellierers zu filtern. [Erfahren Sie mehr über die Arbeit mit dem Abfrage-Modeler](../../query/query-modeler-overview.md).
 
@@ -190,9 +190,9 @@ Die hinzugefügten Felder werden mit dem Aktivitätsnamen und dem Tabellennamen 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment_reconciliation"
 >title="Abstimmung"
->abstract="Die **Abstimmungsaktivität** kann verwendet werden, um Daten aus dem Campaign-Datenbankschema mit Daten aus einem anderen Schema oder mit Daten aus einem temporären Schema abzustimmen, z. B. mit Daten, die mithilfe der Aktivität „Datei laden“ hochgeladen wurden. Diese Art von Verknüpfung definiert einen Link zu einem eindeutigen Eintrag. Adobe Campaign erstellt einen Link zu einer Zieltabelle, indem ein Fremdschlüssel eingefügt wird, der eine Referenz zum eindeutigen Eintrag enthält."
+>abstract="Die **Abstimmungsaktivität** kann verwendet werden, um Daten aus dem Campaign-Datenbankschema mit Daten aus einem anderen Schema oder mit Daten aus einem temporären Schema abzustimmen, z. B. mit Daten, die mithilfe der Aktivität „Datei laden“ hochgeladen wurden. Diese Art von Verknüpfung definiert eine Abstimmung mit einem eindeutigen Datensatz. Adobe Campaign erstellt eine Verknüpfung zu einer Zieltabelle, indem ein Fremdschlüssel eingefügt wird, der eine Referenz zum eindeutigen Eintrag enthält."
 
-Die **Abstimmungsaktivität** kann verwendet werden, um Daten aus dem Campaign-Datenbankschema mit Daten aus einem anderen Schema oder mit Daten aus einem temporären Schema abzustimmen, z. B. mit Daten, die mithilfe der Aktivität „Datei laden“ hochgeladen wurden. Diese Art von Verknüpfung definiert einen Link zu einem eindeutigen Eintrag. Adobe Campaign erstellt einen Link zu einer Zieltabelle, indem ein Fremdschlüssel eingefügt wird, der eine Referenz zum eindeutigen Eintrag enthält.
+Die **Abstimmungsaktivität** kann verwendet werden, um Daten aus dem Campaign-Datenbankschema mit Daten aus einem anderen Schema oder mit Daten aus einem temporären Schema abzustimmen, z. B. mit Daten, die mithilfe der Aktivität „Datei laden“ hochgeladen wurden. Diese Art von Verknüpfung definiert eine Abstimmung mit einem eindeutigen Datensatz. Adobe Campaign erstellt eine Verknüpfung zu einer Zieltabelle, indem ein Fremdschlüssel eingefügt wird, der eine Referenz zum eindeutigen Eintrag enthält.
 
 Mit dieser Option können Sie zum Beispiel das Land eines Profils, das in einer hochgeladenen Datei angegeben ist, mit einem der Länder abstimmen, die in der dedizierten Tabelle der Campaign-Datenbank verfügbar sind.
 

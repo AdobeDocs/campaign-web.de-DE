@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 75%
+ht-degree: 77%
 ---
 # Erste Schritte mit Versandberichten {#reports}
 
@@ -71,13 +71,13 @@ Führen Sie folgende Schritte aus, um Berichte anzuzeigen und zu verwalten:
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
->title="LINE-Versand - Übersicht"
+>title="LINE-Versand – Überblick"
 >abstract="Zu versendende Nachrichten, zugestellte Nachrichten und Versandfehler für Ihren LINE-Versand anzeigen."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_targeted_population"
 >title="LINE-Zielpopulation"
->abstract="Das Diagramm **Zielgruppenpopulation** und die Tabelle zeigen Daten in Bezug auf Ihre LINE-Zielgruppe an: zu versendende Nachrichten und Ausschlüsse."
+>abstract="Das Diagramm und die Tabelle **Zielgruppenpopulation** zeigen Daten in Bezug auf Ihre LINE-Zielgruppe an: zu versendende Nachrichten und Ausschlüsse."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_overall_stats"
@@ -87,9 +87,9 @@ Führen Sie folgende Schritte aus, um Berichte anzuzeigen und zu verwalten:
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_exclusions"
 >title="LINE-Ausschlüsse"
->abstract="Das **Ausschlüsse** Diagramm und die Tabelle zeigen die Gründe an, die verhindert haben, dass ausgeschlossene Profile die LINE-Nachricht erhalten haben."
+>abstract="Das Diagramm und die Tabelle **Ausschlüsse** zeigen die Gründe an, die verhindert haben, dass ausgeschlossene Profile die LINE-Nachricht erhalten haben."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_throughput_line"
 >title="LINE-Versanddurchsatz"
->abstract="Der **Versanddurchsatz** zeigt die Versandgeschwindigkeit Ihrer LINE-Nachrichten innerhalb eines bestimmten Zeitraums an."
+>abstract="Der Bericht **Versanddurchsatz** zeigt die Versandgeschwindigkeit Ihrer LINE-Nachrichten innerhalb eines bestimmten Zeitraums an."

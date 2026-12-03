@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '389'
-ht-degree: 78%
+ht-degree: 100%
 ---
 # Erste Schritte mit globalen Berichten {#global-report-gs}
 
@@ -68,25 +68,25 @@ Gehen Sie wie folgt vor, um auf Ihre globalen Berichte zuzugreifen und sie zu ve
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_deliveries_overview"
->title="LINE-Versand - Übersicht"
->abstract="Zu versendende Nachrichten, zugestellte Nachrichten und Versandfehler für LINE anzeigen."
+>title="LINE-Versand – Überblick"
+>abstract="Zeigen Sie zu versendende Nachrichten, zugestellte Nachrichten und Versandfehler für LINE an."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_targeted_audience"
 >title="LINE-Zielgruppe"
->abstract="Die Audience des LINE-Versands und die resultierenden Versandergebnisse anzeigen."
+>abstract="Zeigen Sie die Zielgruppe nach LINE-Versand und die daraus resultierenden Versandergebnisse an."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_delivery_stats"
 >title="LINE-Versandstatistiken"
->abstract="Wichtige Versandergebnisse für LINE-Nachrichten anzeigen, einschließlich zu versendender Nachrichten, zugestellter Nachrichten und Versandfehler."
+>abstract="Zeigen Sie wichtige Versandergebnisse für LINE-Nachrichten an, einschließlich zu versendender Nachrichten, zugestellter Nachrichten und Versandfehler."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_exclusions"
 >title="LINE-Ausschlussgründe"
->abstract="Anzeigen, warum Zielgruppenprofile vom LINE-Versand ausgeschlossen wurden, z. B. Eignungs-, Validierungs- oder Konfigurationsregeln."
+>abstract="Zeigen Sie an, warum Zielgruppenprofile vom LINE-Versand ausgeschlossen wurden, z. B. Eignungs-, Validierungs- oder Konfigurationsregeln."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_throughput_line"
 >title="LINE-Versanddurchsatz"
->abstract="Zeigt die Versandrate von LINE-Nachrichten im Zeitverlauf an."
+>abstract="Zeigen Sie die Versandrate von LINE-Nachrichten im Zeitverlauf an."
