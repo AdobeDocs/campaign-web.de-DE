@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 86%
+ht-degree: 100%
 ---
 # Erste Schritte mit Kampagnenberichten {#campaign-reports}
 
@@ -68,7 +68,7 @@ Gehen Sie wie folgt vor, um auf Kampagnenberichte zuzugreifen und diese zu verwa
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_deliveries_overview"
 >title="Versandübersicht"
->abstract="Zu versendende Nachrichten, zugestellte Nachrichten und Versandfehler für LINE anzeigen."
+>abstract="Zeigen Sie zu versendende Nachrichten, zugestellte Nachrichten und Versandfehler für LINE an."
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_target"
@@ -83,4 +83,4 @@ Gehen Sie wie folgt vor, um auf Kampagnenberichte zuzugreifen und diese zu verwa
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_click_streams"
 >title="Generierte Clickstreams"
->abstract="Zeigt die verfolgte Link-Aktivität an, die von den Empfängern des LINE-Versands generiert wurde."
+>abstract="Zeigen Sie die verfolgte Link-Aktivität an, die von den Empfängern und Empfängerinnen des LINE-Versands generiert wurde."
