@@ -19,7 +19,7 @@ ht-degree: 100%
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_approval"
 >title="Aktivität „Validierung“"
->abstract="Eine Aktivität des Typs **Validierung** erfordert die Beteiligung einer Benutzerin bzw. eines Benutzers. Weisen Sie die Aufgabe einer Gruppe oder einer einzelnen Benutzerin bzw. einem einzelnen Benutzer zu, passen Sie den Benachrichtigungstitel und die Nachricht an und definieren Sie die möglichen Antworten als Ausgabeverzweigungen."
+>abstract="Eine Aktivität des Typs **Validierung** erfordert die Beteiligung einer Benutzerin bzw. eines Benutzers. Die Aufgabe einer Gruppe oder einer einzelnen Benutzerin bzw. einem einzelnen Benutzer zuweisen, den Benachrichtigungstitel und die Nachricht anpassen und die möglichen Antworten als Ausgabeverzweigungen definieren."
 
 Die Workflow-Aktivität **Validierung** ermöglicht es Ihnen, die Aufgabe einer Gruppe oder einer einzelnen Benutzerin bzw. einem einzelnen Benutzer zuzuweisen, den Titel und die Nachricht der Benachrichtigungs-E-Mail anzupassen und die möglichen Antworten (z. B. Ja/Nein) als Ausgabeverzweigungen zu definieren.
 
