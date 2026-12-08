@@ -20,18 +20,12 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '560'
+source-wordcount: '515'
 ht-degree: 100%
 ---
 # Erstellen und Verwalten generativer Modelle {#generative-models}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn3"
->title="Integration von Bilderzeugungsmodellen"
->abstract="Aktivieren Sie die nahtlose Integration von standardmäßigen und benutzerdefinierten Firefly-Modellen zusammen mit genehmigten Bildmodellen von Drittanbietern, um die Flexibilität, Kontrolle und Markenausrichtung beim Erzeugen von Bildern zu verbessern."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=de" text="Siehe Versionshinweise"
 
 Erweitern Sie Ihre KI-Bilderstellungsfunktionen mit integrierten Modellen, benutzerdefinierten Firefly-Modellen und Drittanbietern für Bildgenerierung, um Ihre spezifischen Anforderungen zu erfüllen und die Markenausrichtung zu verbessern.
 

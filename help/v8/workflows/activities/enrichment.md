@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '2702'
-ht-degree: 88%
+source-wordcount: '2734'
+ht-degree: 87%
 ---
 # Anreicherung {#enrichment}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn3"
+>title="Anreicherung externer Datenbanken"
+>abstract="Sie können jetzt in der Aktivität Anreicherung oder Zielgruppe aufbauen Daten aus einer externen Datenbank anreichern."
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=de" text="Siehe Versionshinweise"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"

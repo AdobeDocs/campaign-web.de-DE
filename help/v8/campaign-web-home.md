@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 100%
+source-wordcount: '707'
+ht-degree: 89%
 ---
 # Dokumentation zur Adobe Campaign Web-Benutzeroberfläche {#campaign-documentation}
 
@@ -66,13 +66,13 @@ Hier erhalten Sie einen Einblick in die neuesten Verbesserungen in Adobe Campaig
 >[!BEGINTABS]
 
 
->[!TAB Version März 2026]
+>[!TAB Version September &#39;26]
 
-Die Version März ist live. Neue Funktionen und Verbesserungen sind jetzt in der Campaign Web-Benutzeroberfläche verfügbar. Zu den Highlights gehören:
+Die September-Version ist live. Neue Funktionen und Verbesserungen sind jetzt in der Campaign Web-Benutzeroberfläche verfügbar. Zu den Highlights gehören:
 
-* **Schemaerstellung (GA)** – Erstellen und verwalten Sie Schemata direkt in der Campaign Web-Benutzeroberfläche.
-* **Designs in E-Mail-Designer (LA)** – Wenden Sie wiederverwendbare Design-Stile und Variablen an, um den E-Mail-Inhalt konsistent mit Ihrer Marke zu halten.
-* **Workflow-Verbesserungen** – Die Aktivitäten **Automatischer Versand** und **Start** sind jetzt verfügbar und **Joins** unterstützen jetzt die Option „ODER“. Sie können Ihren Workflows jetzt auch mehrere Verzweigungen hinzufügen.
+* **LINE-Kanal** - Erstellen und senden Sie LINE-Nachrichten mithilfe von Text-, Bild- oder Videoinhalten in eigenständigen Sendungen oder in Workflows neben Ihren anderen Kanälen.
+* **Zusätzliche Validierungstypen** - Sie können jetzt zusätzlich zu Inhalts- und Zielgruppengenehmigungen Budget- und Versandstartgenehmigungen für Campaign-Sendungen verlangen.
+* **Anreicherung externer Datenbanken** - In der Aktivität **Anreicherung** oder **Zielgruppe aufbauen** können jetzt Daten aus einer externen Datenbank angereichert werden.
 
 Eine vollständige Übersicht finden Sie in den Versionshinweisen.
 
