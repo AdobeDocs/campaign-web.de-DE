@@ -19,18 +19,12 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '348'
+source-wordcount: '307'
 ht-degree: 100%
 ---
 # Über Schemata {#schemas}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn1"
->title="Schema-Authoring"
->abstract="Sie können Schemata jetzt direkt über die Campaign Web-Benutzeroberfläche erstellen und verwalten. Sie können neue Tabellen erstellen, vorhandene Schemata erweitern und benutzerdefinierte Formulare erstellen."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=de" text="Siehe Versionshinweise"
 
 >[!CONTEXTUALHELP]
 >id="acw_schema"

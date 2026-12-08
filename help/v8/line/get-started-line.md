@@ -25,21 +25,27 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 22%
+source-wordcount: '213'
+ht-degree: 25%
 ---
 # Erste Schritte mit LINE-Nachrichten {#get-started-line}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn1"
+>title="LINE-Kanal"
+>abstract="Adobe Campaign unterstützt jetzt den LINE-Kanal. Erstellen und senden Sie LINE-Nachrichten mithilfe von Text-, Bild- oder Videoinhalten in eigenständigen Sendungen oder in Workflows neben Ihren anderen Kanälen."
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=de" text="Siehe Versionshinweise"
 
 LINE ist ein Programm für kostenloses Instant Messaging, Sprach- und Videoanrufe, das für alle Mobilgeräte und für Desktop verfügbar ist. Sie können Adobe Campaign verwenden, um LINE-Nachrichten zu senden. Verwenden Sie LINE in eigenständigen Sendungen oder in Workflows zusammen mit Ihren anderen Kanälen.
 
 ![Beispiel einer auf einem Mobilgerät empfangenen LINE-Nachricht](assets/line-message.png)
 
-* **[!UICONTROL Sendungen]**: Erstellen Sie einen eigenständigen LINE-Versand über das Menü **[!UICONTROL Sendungen]** in der linken Leiste, ähnlich wie SMS oder Push. [Weitere Informationen](send-line.md).
+* **[!UICONTROL Sendungen]**: Erstellen Sie über das Menü **[!UICONTROL Sendungen]** in der linken Leiste einen eigenständigen LINE-Versand, ähnlich wie bei SMS oder Push. [Weitere Informationen](send-line.md).
 
-* **[!UICONTROL Workflows]**: Fügen Sie auf der Workflow-Arbeitsfläche die Aktivität **[!UICONTROL LINE]**-Kanal hinzu, wählen Sie eine Versandvorlage aus und definieren Sie dann Inhalt und Einstellungen im Versand-Dashboard. Weitere Informationen zu Kanalaktivitäten finden Sie in [diesem Abschnitt](../workflows/activities/channels.md).
+* **[!UICONTROL Workflows]**: Fügen Sie auf der Workflow-Arbeitsfläche die Kanalaktivität **[!UICONTROL LINE]** hinzu, wählen Sie eine Versandvorlage aus und definieren Sie dann im Versand-Dashboard Inhalt und Einstellungen. Weitere Informationen zu Kanalaktivitäten finden Sie in [diesem Abschnitt](../workflows/activities/channels.md).
 
   >[!NOTE]
   >
-  >Ändern Sie in der Aktivität **[!UICONTROL Zielgruppe aufbauen]** die Ihre **[!UICONTROL LINE]**-Kanalaktivität befüllt, die Zielgruppendimension auf **[!UICONTROL Besucherabonnements]**. Stellen Sie sicher, dass Sie **[!UICONTROL Alle Schemata anzeigen]** im Seitenbereich aktivieren. Die Auswahl der Versandvorlage steht erst zur Verfügung, nachdem diese Zielgruppendimension festgelegt wurde.
+  >Ändern Sie in der Aktivität **[!UICONTROL Zielgruppe aufbauen]**, die Ihre Kanalaktivität **[!UICONTROL LINE]** befüllt, die Zielgruppendimension auf **[!UICONTROL Besucherabonnements]**. Stellen Sie sicher, dass Sie **[!UICONTROL Alle Schemata anzeigen]** im seitlichen Bedienfeld aktivieren. Die Auswahl der Versandvorlage steht erst zur Verfügung, nachdem diese Zielgruppendimension festgelegt wurde.

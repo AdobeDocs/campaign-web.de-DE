@@ -23,12 +23,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '932'
-ht-degree: 57%
+source-wordcount: '967'
+ht-degree: 56%
 ---
 # Verwalten des Genehmigungsprozesses {#campaign-approvals}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn2"
+>title="Zusätzliche Validierungstypen"
+>abstract="Zusätzlich zu Inhalts- und Zielgruppengenehmigungen können Sie jetzt Budget- und Versandstart-Genehmigungen für Campaign-Sendungen verlangen."
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=de" text="Siehe Versionshinweise"
 
 >[!IMPORTANT]
 >
@@ -40,8 +46,8 @@ Wenn Validierungen aktiviert sind, müssen Sie Inhalte oder Zielgruppen zur Gene
 
 * **Inhaltsvalidierung**: Validieren von Nachrichteninhalt, Design und Personalisierung. Sie können einen Bearbeitungsschritt vor der Inhaltsvalidierung, die von einem festgelegten Benutzer durchgeführt wird, und einen Validierungsschritt für einen externen Validierungsverantwortlichen hinzufügen, sobald der Inhalt intern genehmigt wurde.
 * **Zielgruppenvalidierung**: Validieren der Zielgruppe und der Zielgruppenkriterien
-* **Budgetvalidierung**: Versandbudget validieren
-* **Versandstart**: Legt fest, wer mit dem Versand an einen bestimmten Validierer beginnen kann
+* **Budgetvalidierung**: Validieren des Versandbudgets
+* **Versandstart**: Schränken Sie ein, wer mit dem Versand an einen bestimmten Validierer beginnen kann
 * **Versandbestätigung**: Vor dem Versand ist eine endgültige Bestätigung erforderlich.
 
 ## Konfigurieren von Validierungseinstellungen {#configure-approvals}
@@ -60,20 +66,20 @@ Führen Sie die folgenden Schritte aus, um die Validierungseinstellungen auf Kam
 
    >[!NOTE]
    >
-   > Wenn Sie eine Validierungsoption aktivieren möchten, klicken Sie auf das Ordnersymbol im Feld **[!UICONTROL Validierungsverantwortliche]**, um einen Benutzer oder eine Benutzergruppe auszuwählen.
+   > Wenn Sie sich entscheiden, eine Genehmigungsoption zu aktivieren, klicken Sie auf das Ordnersymbol im Feld **[!UICONTROL Validierungsverantwortliche(r)]**, um einen Benutzer oder eine Benutzergruppe auszuwählen.
 
-1. Konfigurieren **[!UICONTROL Inhaltsvalidierung]**: Nach der Aktivierung muss der Versandinhalt vor dem Versand validiert werden. Wenn diese Option aktiviert ist, werden zwei Felder angezeigt:
+1. **[!UICONTROL Inhaltsvalidierung konfigurieren]**: Nach der Aktivierung muss der Versandinhalt vor dem Versand validiert werden. Wenn diese Option aktiviert ist, werden zwei Felder angezeigt:
 
    * **[!UICONTROL Inhaltsbearbeitung zuweisen]**: Fügt einen Bearbeitungsschritt vor der Inhaltsvalidierung hinzu. Ein spezieller Benutzer, z. B. ein Webmaster, wird benachrichtigt, dass er den Inhalt bearbeitet, und stellt ihn dann zur Genehmigung bereit.
    * **[!UICONTROL Externe Inhaltsvalidierung]**: Fügt einen Validierungsschritt für einen externen Validierer hinzu, z. B. einen Partner oder Lieferanten, der das Rendering des Versands (z. B. Markenkonsistenz) validiert, sobald der Inhalt intern validiert wurde.
 
-1. Definieren Sie die **[!UICONTROL Zielgruppenvalidierung]**: Nach der Aktivierung muss die Zielgruppe des Versands validiert werden.
+1. Definieren der **[!UICONTROL Zielgruppenvalidierung]**: Nach der Aktivierung muss die Zielgruppe des Versands validiert werden.
 
-1. Legen Sie die **[!UICONTROL Budgetvalidierung]** fest: Wenn diese Option aktiviert ist, muss das Versandbudget validiert werden. Für diese Option muss der Kampagne bereits ein Budget zugewiesen sein. Dies erfolgt derzeit über die Client-Konsole.
+1. Budgetvalidierung **[!UICONTROL festlegen]**: Nach der Aktivierung muss das Versandbudget validiert werden. Für diese Option muss der Kampagne bereits ein Budget zugewiesen sein. Dies erfolgt derzeit über die Client-Konsole.
 
-1. Wählen Sie **[!UICONTROL Versandstart]** aus, um den Versandstart auf einen bestimmten Benutzer oder eine bestimmte Benutzergruppe zu beschränken. Wenn ein(e) nicht autorisierte(r) Benutzende(r) versucht, den Versand durchzuführen, wird ein Fehler angezeigt, der angibt, dass er/sie nicht berechtigt ist, diesen Vorgang auszuführen.
+1. **[!UICONTROL Versandstart festlegen]**: Den Versandstart auf einen bestimmten Benutzer oder eine bestimmte Benutzergruppe beschränken. Wenn ein(e) nicht autorisierte(r) Benutzende(r) versucht, den Versand durchzuführen, wird ein Fehler angezeigt, der angibt, dass er/sie nicht berechtigt ist, diesen Vorgang auszuführen.
 
-1. Legen Sie die Option **[!UICONTROL Versand vor dem Senden bestätigen]** fest. Erfordert eine letzte manuelle Bestätigung vor dem Senden, auch nachdem alle anderen Validierungen abgeschlossen sind.
+1. Festlegen von **[!UICONTROL Versand vor dem Senden bestätigen]**: Erfordert vor dem Senden eine letzte manuelle Bestätigung, auch nachdem alle anderen Validierungen abgeschlossen sind.
 
 >[!NOTE]
 >
@@ -98,7 +104,7 @@ Führen Sie nach der Erstellung des Versands die folgenden Schritte aus, um den 
 
 1. Klicken Sie auf die Schaltfläche **[!UICONTROL Zielgruppe übermitteln]**. Designierte Prüfende können anschließend genehmigen oder ablehnen. Weitere Informationen finden Sie in diesem [Abschnitt](#approve-reject).
 
-   ![Screenshot mit der Schaltfläche „Ziel übermitteln“](assets/approvals5.png){zoomable="yes"}
+   ![Screenshot, der die Schaltfläche „Ziel übermitteln“ zeigt](assets/approvals5.png){zoomable="yes"}
 
    Der Genehmigungsstatus ändert sich in „Ausstehend“. Weitere Informationen finden Sie in diesem [Abschnitt](#track-approvals).
 
@@ -120,7 +126,7 @@ Designierte Reviewer können Content-, Zielgruppen- und Budgetübermittlungen ge
 
 1. Überprüfen Sie die Inhalts- oder Zielinformationen.
 
-1. Klicken Sie auf die Schaltfläche **[!UICONTROL Inhalt]**, **[!UICONTROL Zielgruppe]** oder **[!UICONTROL Budget]**.
+1. Klicken Sie auf die Schaltfläche **[!UICONTROL Inhalt genehmigen]**, **[!UICONTROL Ziel genehmigen]** oder **[!UICONTROL Budget genehmigen]**.
 
    ![Screenshot der Schaltfläche „Inhalt genehmigen“ im Versand-Dashboard](assets/approvals3.png){zoomable="yes"}
 

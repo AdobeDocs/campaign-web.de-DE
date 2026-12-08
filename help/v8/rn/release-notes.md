@@ -60,12 +60,12 @@ _22. September 2026_
 ### Verbesserungen {#26-9-improvements}
 
 * **Seitennavigationszugriff**: Administratoren können jetzt bestimmte Menüeinträge in der Seitennavigation ausblenden. [Weitere Informationen](../administration/schemas-browse-access.md#screen-def)
-* **Zusätzliche Validierungstypen**: Sie können jetzt neben Inhalts- und Zielgruppengenehmigungen auch Budget- und Versandstart-Genehmigungen für Campaign-Sendungen verlangen. [Weitere Informationen](../campaigns/campaign-approvals.md#configure-approvals)
+* **Zusätzliche Validierungstypen**: Sie können jetzt zusätzlich zu Inhalts- und Zielgruppenvalidierungen Budget- und Versandstart-Validierungen für Campaign-Sendungen verlangen. [Weitere Informationen](../campaigns/campaign-approvals.md#configure-approvals)
 * **Besucherbasiertes SMS-Targeting**: Das Besucher-Zielgruppen-Mapping ist jetzt für SMS-Sendungen verfügbar. [Weitere Informationen](../sms/create-sms.md)
 * **Schaltfläche zum Abbrechen des Workflows**: Mit der neuen Schaltfläche **Abbrechen** können Sie nicht gespeicherte Änderungen in einem Workflow rückgängig machen. [Weitere Informationen](../workflows/orchestrate-activities.md#save-cancel)
-* **Deduplizierung mit mehreren Werten**: Die Option **Nach einer Liste von Werten** unterstützt jetzt mehrere Attribute. [Weitere Informationen](../workflows/activities/deduplication.md#deduplication-configuration)
+* **Deduplizierung mit mehreren Werten**: Die Option **Nach einer Werteliste** unterstützt jetzt mehrere Attribute. [Weitere Informationen](../workflows/activities/deduplication.md#deduplication-configuration)
 * **Mobile-Zielgruppen-Mapping**: Sie können jetzt Zielgruppen-Mappings für Mobile-App-Ziele erstellen. [Weitere Informationen](../administration/target-mappings.md#create-mapping)
-* **Anreicherung externer Datenbanken**: Sie können jetzt Daten aus einer externen Datenbank in der Aktivität **Anreicherung** oder **Zielgruppe erstellen** anreichern. [Weitere Informationen](../workflows/activities/enrichment.md#external-data)
-* **Abstimmung der Dateizielgruppe**: Sie können jetzt konfigurieren, ob Empfängerinnen und Empfänger in die Datenbank importiert werden sollen, wenn die Zielgruppe aus einer Datei ausgewählt wird. [Weitere Informationen](../audience/file-audience.md#upload)
-* **Direkte Joins für Sammlungen**: Wenn Sie ein Attribut direkt aus einer Sammlung auswählen, können Sie jetzt auswählen, wie die Bedingung erstellt wird: mithilfe der empfohlenen Standardoption, einer Aggregatfunktion oder einer erweiterten direkten Join. [Weitere Informationen](../query/build-query.md#links)
+* **Anreicherung externer Datenbanken**: In der Aktivität **Anreicherung** oder **Zielgruppe aufbauen** können jetzt Daten aus einer externen Datenbank angereichert werden. [Weitere Informationen](../workflows/activities/enrichment.md#external-data)
+* **Abstimmung der Datei-Audience**: Sie können jetzt konfigurieren, ob Empfängerinnen und Empfänger in die Datenbank importiert werden sollen, wenn eine Audience aus einer Datei ausgewählt wird. [Weitere Informationen](../audience/file-audience.md#upload)
+* **Direkte Joins für Sammlungen**: Wenn Sie ein Attribut direkt aus einer Sammlung auswählen, können Sie jetzt auswählen, wie die Bedingung erstellt wird: mit der empfohlenen Standardoption, einer Aggregatfunktion oder einer erweiterten direkten Join. [Weitere Informationen](../query/build-query.md#links)
 

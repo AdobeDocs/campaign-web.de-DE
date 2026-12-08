@@ -10,18 +10,12 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '489'
+source-wordcount: '427'
 ht-degree: 96%
 ---
 # Join {#join}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn5"
->title="Mehrere Workflow-Verzweigungen und Join-Aktivität"
->abstract="Mehrere Verzweigungen werden jetzt unterstützt. Anstatt eine Verzweigung zu verwenden, können Sie auf der Symbolleiste auf „Verzweigung hinzufügen“ klicken. Die Aktivität „Und-Join“ wurde ebenfalls verbessert. Es handelt sich jetzt um eine allgemeine Join-Aktivität, die es Ihnen ermöglicht, zwischen den Join-Optionen UND und ODER zu wählen."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=de" text="Siehe Versionshinweise"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_and-join"
@@ -33,7 +27,7 @@ ht-degree: 96%
 >title="Aktivität „Join“"
 >abstract="Die Aktivität **Join** ermöglicht das Zusammenführen mehrerer eingehender Transitionen. Auswählen, ob der Vorgang fortgesetzt werden soll, wenn alle eingehenden Transitionen abgeschlossen sind (AND) oder wenn eine eingehende Transition abgeschlossen ist (OR)."
 
-Die Aktivität **Zusammenführen** ist eine Aktivität **Fluss-Steuerung**. Sie synchronisiert mehrere Ausführungszweige eines Workflows.
+Die Aktivität **Zusammenführen** ist eine Aktivität der **Fluss-Steuerung**. Sie synchronisiert mehrere Ausführungszweige eines Workflows.
 Sie können auswählen, wie eingehende Transitionen ausgewertet werden sollen:
 
 * **UND:** Wird nur fortgesetzt, nachdem alle ausgewählten eingehenden Transitionen aktiviert wurden.
