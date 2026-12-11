@@ -25,7 +25,7 @@ Der Bericht **[!UICONTROL Öffnungen]** ermöglicht es, die Sendungen zu identif
 
 ![](assets/delivery_reports_opens.png)
 
-In vier Tabellen und Grafiken wird die Darstellung der Gesamtzahl der Empfänger dargestellt, die eine E-Mail geöffnet haben. Diese Tabellen sind geordnet nach:
+In vier Tabellen und Grafiken wird die Darstellung der Gesamtzahl der Empfänger aufgeschlüsselt, die eine E-Mail geöffnet haben. Diese Tabellen sind geordnet nach:
 
 * Browser
 * Gerät
